@@ -104,6 +104,7 @@ export default function CharaLandingPage() {
                         <a href={"#collection"} className="hover:text-amber-700 transition">Our Collection</a>
                         <a href={"#waitlist"} className="hover:text-amber-700 transition">Waitlist</a>
                         <a href={"#contact"} className="hover:text-amber-700 transition">Contact Us</a>
+                        <a href={"/chara-shop"} className="hover:text-amber-700 transition">Portal</a>
                     </div>
                 </div>
             </header>
