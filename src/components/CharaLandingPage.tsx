@@ -480,7 +480,7 @@ export default function CharaLandingPage() {
                     </div>
 
                     <div className="border-t border-amber-400/10 pt-8 text-sm">
-                        <p>&copy; 2025 Chara Love the Beauty Limited. All rights reserved.</p>
+                        Copyright &copy; {new Date().getFullYear()} - powered by <b><a href="http://www.newtechsoftwares.com" target="_blank">Newtech Softwares</a></b>
                     </div>
                 </div>
             </footer>
